@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Threads Vault</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">
+            🧠 Threads Vault
+        </div>
+
+        <nav class="menu">
+<div class="menu-item active" data-category="all">🏠 Library</div>
+<div class="menu-item" data-category="favorites">⭐ Favorites</div>
+<div class="menu-item" data-category="Image Prompt">🖼 Image Prompts</div>
+<div class="menu-item" data-category="Video Prompt">🎬 Video Prompts</div>
+<div class="menu-item" data-category="Design">🎨 Design</div>
+<div class="menu-item" data-category="AI Tool">🤖 AI Tools</div>
+<div class="menu-item" data-category="Business Idea">💼 Business</div>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Prompt Library</h1>
+                <p>Your offline AI knowledge base</p>
+            </div>
+
+            <input
+                id="search"
+                type="text"
+                placeholder="Search prompts, creators, tools..."
+            >
+        </header>
+
+        <section id="stats" class="stats"></section>
+
+        <section id="results" class="cards"></section>
+
+    </main>
+
+</div>
+
+<!-- Prompt Modal -->
+<div id="promptModal" class="modal hidden">
+    <div class="modal-content">
+
+        <div class="modal-header">
+            <div id="modalBadge"></div>
+            <button id="closeModal">&times;</button>
+        </div>
+
+        <div class="modal-user" id="modalUser"></div>
+
+        <div class="modal-body">
+            <pre id="modalPrompt"></pre>
+        </div>
+
+        <div class="modal-footer">
+            <button id="modalCopy">📋 Copy</button>
+            <a id="modalThread"
+               target="_blank">
+               🔗 Open Thread
+            </a>
+        </div>
+
+    </div>
+</div>   <!-- promptModal -->
+
+<script src="app.js"></script>
+</body>
+</html>

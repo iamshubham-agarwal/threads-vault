@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Cache
+.pytest_cache/
+
+# OS
+Thumbs.db
+# Local backup files
+*_backup.py
+*_backup.html
+*_backup.css
+*_backup.js
+*.bak
