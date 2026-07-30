@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: threads-vault
+    runtime: python
+    plan: free
+
+    buildCommand: |
+      pip install -r requirements.txt
+
+    startCommand: |
+      python server.py
+
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11
+
