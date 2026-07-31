@@ -2,7 +2,6 @@ from flask import Flask, jsonify, send_from_directory
 import sqlite3
 import os
 
-
 app = Flask(__name__)
 
 
@@ -92,15 +91,6 @@ ORDER BY p.id
 
     return jsonify(data)
 
-@app.route("/media/<path:file>")
-def media(file):
-
-    return send_from_directory(
-        os.path.expanduser(
-            "~/Threads_Archive/media/images"
-        ),
-        file
-    )
 
 @app.route("/api/stats")
 def stats():
